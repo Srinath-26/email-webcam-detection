@@ -94,11 +94,8 @@ Allow camera access if prompted. The application uses camera index `0`, compares
 frames against the first frame, and saves snapshots under `images/`. Press **q**
 while the video window has focus to exit.
 
-**Current limitation:** when detected motion ends, `main.py` calls `send_email()`
-without its required `image_path` argument. This raises a `TypeError` instead of
-sending the alert. To enable that path, change the call to
-`send_email(image_with_object)`. The standalone email helper below already passes
-an image path.
+When detected motion ends, `main.py` passes the selected snapshot to
+`send_email(image_with_object)` to send an email alert with the image attached.
 
 ## Run `emailing.py`
 
