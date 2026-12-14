@@ -1,0 +1,19 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+
+# IDE and macOS files
+.idea/
+.DS_Store
+
+# Captured webcam images
+images/
