@@ -15,8 +15,7 @@ through Gmail's SMTP server.
 
 ## Requirements
 
-- Python 3.10–3.12. The email helper uses `imghdr`, which is unavailable in Python
-  3.13 and later.
+- Python 3.10 or newer, with a compatible OpenCV installation.
 - OpenCV (`opencv-python`). The remaining imports are Python standard-library modules.
 - A working webcam, camera permissions, and a desktop capable of displaying OpenCV windows.
 - Internet access and a Gmail account with an app password for sending email.
@@ -121,7 +120,6 @@ Replace `images/example.png` with the path to an existing image.
   variables before starting either script, including the webcam script.
 - **`ModuleNotFoundError: cv2`:** activate your virtual environment and install
   `opencv-python` there.
-- **`ModuleNotFoundError: imghdr`:** use Python 3.10–3.12.
 - **Missing image:** create `images/` and provide the image expected by the email helper.
 - **Camera/OpenCV error:** check camera permissions and availability. The current
   webcam script does not handle failed frame capture.
